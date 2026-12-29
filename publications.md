@@ -19,7 +19,7 @@ title: Publications
 
 
 - [REPAIR: Resolving Long-Tail Confusion in Scientific Retrievers via Fact-Verified Iterative Refinement](https://arxiv.org/abs/2609.18262)<br>
-  **Yerim Oh**, Gunhee Kim<br>
+  **Yerim Oh**, [Gunhee Kim](https://vision.snu.ac.kr/gunhee/)<br>
   EMNLP 2026<br>
 
 
