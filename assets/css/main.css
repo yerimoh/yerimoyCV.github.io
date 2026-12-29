@@ -404,3 +404,9 @@ img.mfp-img{width:auto;max-width:100%;height:auto;display:block;line-height:0;-w
 .bio-links p:first-child{margin-top:1.5em;}
 .bio-links a{display:inline-flex;align-items:center;line-height:1.2;}
 .bio-icon{width:16px;height:16px;flex:none;margin-right:7px;fill:currentColor;}
+/* Publications: separate title / authors / venue */
+.pub-title a{font-weight:700;color:#1a1a1a;}
+.pub-authors{font-size:.9em;color:#777;}
+.pub-authors a,.pub-authors a:visited{color:#777;}
+.pub-authors strong{color:#222;}
+.pub-venue{font-size:.9em;font-style:italic;font-weight:600;color:#444;}
