@@ -7,7 +7,7 @@ layout: page
 
 Here is **Yerim Oh**.<br>
 
-I’m a Ph.D. student in the Interdisciplinary Program in AI (IPAI) at Seoul National University, advised by [Prof. Gunhee Kim](https://vision.snu.ac.kr/), in the Vision & Learning Lab. I am also a research intern at [LG AI Research](https://www.lgresearch.ai/) (Material Intelligence Lab). My research focuses on **AI for Science** and **Natural Language Processing**. My long-term goal is to build AI scientists that people can trust: models that read scientific literature accurately and write research that holds up to scrutiny.
+I’m a Ph.D. student in the Interdisciplinary Program in AI (IPAI) at [Seoul National University](https://en.snu.ac.kr/), advised by [Prof. Gunhee Kim](https://vision.snu.ac.kr/), in the Vision & Learning Lab. I am also a research intern at [LG AI Research](https://www.lgresearch.ai/) (Material Intelligence Lab). My research focuses on **AI for Science** and **Natural Language Processing**. My long-term goal is to build AI scientists that people can trust: models that read scientific literature accurately and write research that holds up to scrutiny.
 
 My current research interests include, but are not limited to:
 
