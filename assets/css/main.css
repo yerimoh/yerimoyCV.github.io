@@ -410,3 +410,6 @@ img.mfp-img{width:auto;max-width:100%;height:auto;display:block;line-height:0;-w
 .pub-authors a,.pub-authors a:visited{color:#777;}
 .pub-authors strong{color:#222;}
 .pub-venue{font-size:.9em;font-style:italic;font-weight:600;color:#444;}
+/* Muted description line under a list item */
+.item-desc{font-size:.9em;color:#777;}
+.item-desc a,.item-desc a:visited{color:#777;text-decoration:underline;}
