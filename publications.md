@@ -26,8 +26,7 @@ title: Publications
 
 - [Incorporating Domain Knowledge into Materials Tokenization](https://aclanthology.org/2025.acl-long.474/)  <br>
   **Yerim Oh**, Jun-Hyung Park, Junho Kim, SungHo Kim, SangKeun Lee<br>
-  ACL 2025<br>
-  <span style="color:red">SAC Highlights </span> (47 of 3,000 accepted papers).
+  ACL 2025 <span style="display:inline-block; margin-left:6px; padding:1px 9px; border:1px solid #d93025; border-radius:999px; background:#fdecea; color:#c5221f; font-size:0.78em; font-weight:600; line-height:1.6; vertical-align:middle; white-space:nowrap;">SAC Highlights · 47 of 3,000 accepted papers</span><br>
 
 
 - [MELT: Materials-aware Continued Pre-training for Language Model Adaptation to Materials Science](https://arxiv.org/abs/2410.15126)<br>
