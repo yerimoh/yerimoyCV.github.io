@@ -7,7 +7,7 @@ layout: page
 
 Here is **Yerim Oh**.<br>
 
-I am a Ph.D. student in the Interdisciplinary Program in AI at [Seoul National University](https://en.snu.ac.kr/), advised by [Prof. Gunhee Kim](https://vision.snu.ac.kr/), in the Vision & Learning Lab. I am also a research intern at [LG AI Research](https://www.lgresearch.ai/) (Material Intelligence Lab). My research focuses on **AI for Science** and **Natural Language Processing**. My long-term goal is to build AI scientists that people can trust: models that read scientific literature accurately and write research that holds up to scrutiny. My current research interests include, but are not limited to:
+I am a Ph.D. student in the Interdisciplinary Program in AI at [Seoul National University](https://en.snu.ac.kr/), advised by [Prof. Gunhee Kim](https://vision.snu.ac.kr/), in the Vision & Learning Lab. I am also a research intern at [LG AI Research](https://www.lgresearch.ai/) (Materials Intelligence Lab). My research focuses on **AI for Science** and **Natural Language Processing**. My long-term goal is to build AI scientists that people can trust: models that read scientific literature accurately and write research that holds up to scrutiny. My current research interests include, but are not limited to:
 
 - **Model**: Domain-specific models (especially materials), such as domain-aware tokenization and pre-training
 - **Retrieve**: Scientific retrievers that stay accurate on long-tail knowledge
@@ -19,7 +19,7 @@ I am always open to discussion and collaboration. Feel free to reach out at - ye
 ---
 
 ## News and Updates
-- **Dec 2026**: I joined [LG AI Research](https://www.lgresearch.ai/) (Material Intelligence Lab) as a research intern!      
+- **Dec 2026**: I joined [LG AI Research](https://www.lgresearch.ai/) (Materials Intelligence Lab) as a research intern!      
 - **Oct 2026**: A paper ([REPAIR]()) got accepted to EMNLP 2026.      
 - **Jun 2026**: I spoke at [SNU × NVIDIA with Jensen Huang](https://www.linkedin.com/posts/yerim-oh_nvidia-kjensen-buildaclaw-activity-7469912748575965185-IN6D?utm_source=share&utm_medium=member_desktop&rcm=ACoAADUu3ksBPXi4H9FfA-vGiQp-fEOSfVv_Dak) 💚    
 - **May 2025**: A paper ([MATTER](https://aclanthology.org/2025.acl-long.474/)) got accepted to ACL 2025 <span style="color:red">SAC Highlights</span>.       
@@ -37,7 +37,7 @@ I am always open to discussion and collaboration. Feel free to reach out at - ye
 ----
 
 ## Experience
-- **2026.12-Present:** LG AI Research, Material Intelligence Lab     
+- **2026.12-Present:** LG AI Research, Materials Intelligence Lab     
 
 
 
